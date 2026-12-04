@@ -1,0 +1,6 @@
+{
+  "name": "ស្ថាប័ន ម.ស.ក — M.S.K. Institution",
+  "description": "Official institutional portal for M.S.K. Institution (ស្ថាប័ន ម.ស.ក), featuring announcements, events, activities, organizational structure, news, media gallery, and public contact services in Khmer and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

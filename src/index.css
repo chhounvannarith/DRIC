@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #03409B;
+  --color-brand-navy: #123C83;
+  --color-brand-red: #C71511;
+  --color-brand-bg: #F4F7FC;
+  --color-brand-ink: #263449;
+  --color-brand-border: #E5EAF3;
+
+  --font-sans: "Kantumruy Pro", "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", "Kantumruy Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-khmer-formal: "Battambang", "Kantumruy Pro", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #263449;
+    background-color: #F4F7FC;
+    scroll-padding-top: 84px;
+  }
+
+  html[lang="km"] body {
+    line-height: 1.7;
+  }
+
+  html[lang="en"] body {
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+.brand-gradient {
+  background: linear-gradient(115deg, #03409B 0%, #123C83 48%, #C71511 100%);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(115deg, #03409B 0%, #123C83 48%, #C71511 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
