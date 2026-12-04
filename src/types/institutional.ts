@@ -5,6 +5,19 @@ export interface LocalizedText {
   en: string;
 }
 
+export interface HeroSlide {
+  id: string;
+  imageUrl: string;
+  kicker: LocalizedText;
+  title: LocalizedText;
+  headline: LocalizedText;
+  intro: LocalizedText;
+  primaryCtaHref: string;
+  primaryCtaLabel: LocalizedText;
+  secondaryCtaHref: string;
+  secondaryCtaLabel: LocalizedText;
+}
+
 export type AnnouncementCategory = 'all' | 'urgent' | 'administrative' | 'programs' | 'procurement';
 
 export interface AnnouncementItem {

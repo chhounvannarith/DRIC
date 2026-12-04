@@ -4,6 +4,7 @@ import {
   DepartmentNode,
   EventItem,
   GalleryItem,
+  HeroSlide,
   LeaderProfile,
   NewsArticle,
   StatMetric,
@@ -139,6 +140,105 @@ export const UI_COPY = {
     },
   },
 };
+
+export const HERO_SLIDES: HeroSlide[] = [
+  {
+    id: 'slide-hq',
+    imageUrl: IMAGES.heroHeadquarters,
+    kicker: {
+      km: 'គេហទំព័រផ្លូវការ · ស្ថាប័ន ម.ស.ក',
+      en: 'Official Institutional Portal · M.S.K.',
+    },
+    title: {
+      km: 'មជ្ឈមណ្ឌលសិក្សា និងការអភិវឌ្ឍស្ថាប័ន (ម.ស.ក)',
+      en: 'Institute for Institutional Studies & Development (M.S.K.)',
+    },
+    headline: {
+      km: 'កសាងទំនុកចិត្តស្ថាប័ន និងការអភិវឌ្ឍសហគមន៍ប្រកបដោយចីរភាព',
+      en: 'Advancing Institutional Integrity, Research, and Public Service',
+    },
+    intro: {
+      km: 'ស្ថាប័ន ម.ស.ក បំពេញបេសកកម្មលើការស្រាវជ្រាវគោលនយោបាយ ការកសាងសមត្ថភាពធនធានមនុស្ស និងការសម្របសម្រួលកិច្ចសហប្រតិបត្តិការសាធារណៈប្រកបដោយស្តង់ដារវិជ្ជាជីវៈ និងតម្លាភាព។',
+      en: 'M.S.K. Institution coordinates applied policy research, civic capacity building, and cross-sector institutional programs anchored in transparency and measurable public outcomes.',
+    },
+    primaryCtaHref: '#about',
+    primaryCtaLabel: { km: 'ស្វែងយល់បន្ថែម', en: 'Learn More' },
+    secondaryCtaHref: '#announcements',
+    secondaryCtaLabel: { km: 'មើលសេចក្ដីជូនដំណឹង', en: 'View Announcements' },
+  },
+  {
+    id: 'slide-policy',
+    imageUrl: IMAGES.policySummit,
+    kicker: {
+      km: 'អាហារូបករណ៍ និងការស្រាវជ្រាវ ២០២៧',
+      en: '2027 Research & Policy Fellowship',
+    },
+    title: {
+      km: 'ការបើកទទួលពាក្យស្នើសុំមូលនិធិស្រាវជ្រាវគោលនយោបាយ',
+      en: 'Annual Policy Research & Governance Assembly',
+    },
+    headline: {
+      km: 'ជំរុញការវិភាគភស្តុតាង និងនវានុវត្តន៍សេវាសាធារណៈឌីជីថល',
+      en: 'Strengthening Evidence-Based Public Policy & Digital Governance',
+    },
+    intro: {
+      km: 'កម្មវិធីមូលនិធិស្រាវជ្រាវប្រចាំឆ្នាំ ២០២៧ គាំទ្រដល់អ្នកស្រាវជ្រាវ និងមន្ត្រីជំនាញក្នុងការសិក្សាអំពីអភិបាលកិច្ចមូលដ្ឋាន ការបន្ស៊ាំនឹងអាកាសធាតុ និងជំនាញយុវជន។',
+      en: 'Supporting policy scholars and practitioners examining digital public administration, rural climate resilience, and workforce readiness across Cambodia.',
+    },
+    primaryCtaHref: '#announcements',
+    primaryCtaLabel: { km: 'អានសេចក្ដីជូនដំណឹង', en: 'Read Official Notice' },
+    secondaryCtaHref: '#news',
+    secondaryCtaLabel: { km: 'របាយការណ៍ស្រាវជ្រាវ', en: 'View Publications' },
+  },
+  {
+    id: 'slide-forum',
+    imageUrl: IMAGES.dialogueForum,
+    kicker: {
+      km: 'វេទិកាជាតិ · ១៨ ធ្នូ ២០២៦',
+      en: 'National Policy Forum · 18 Dec 2026',
+    },
+    title: {
+      km: 'វេទិកាជាតិស្ដីពី អភិបាលកិច្ចឌីជីថល និងនវានុវត្តន៍',
+      en: 'Executive Dialogue & Multi-Sector Roundtable',
+    },
+    headline: {
+      km: 'តភ្ជាប់ស្ថាប័នសាធារណៈ គ្រឹះស្ថានសិក្សា និងដៃគូអភិវឌ្ឍន៍',
+      en: 'Convening Public Administrators, Scholars & Civic Partners',
+    },
+    intro: {
+      km: 'កិច្ចប្រជុំកំពូលប្រចាំឆ្នាំនៅសាលប្រជុំធំទីស្នាក់ការ ម.ស.ក ដើម្បីពិភាក្សាអំពីស្តង់ដារទិន្នន័យសាធារណៈ និងតម្លាភាពសេវាកម្ម។',
+      en: 'Join our annual plenary dialogue at M.S.K. Headquarters reviewing interoperable public data standards and transparent service delivery.',
+    },
+    primaryCtaHref: '#events',
+    primaryCtaLabel: { km: 'មើលប្រតិទិនព្រឹត្តិការណ៍', en: 'Explore Events' },
+    secondaryCtaHref: '#contact',
+    secondaryCtaLabel: { km: 'ទំនាក់ទំនងចុះឈ្មោះ', en: 'Inquire to Attend' },
+  },
+  {
+    id: 'slide-outreach',
+    imageUrl: IMAGES.fieldTraining,
+    kicker: {
+      km: 'សកម្មភាពមូលដ្ឋាន · ២៥ ខេត្ត-រាជធានី',
+      en: 'Field Operations · 25 Provinces',
+    },
+    title: {
+      km: 'កម្មវិធីកសាងសមត្ថភាព និងភាពជាអ្នកដឹកនាំសហគមន៍',
+      en: 'Provincial Capacity Building & Civic Outreach',
+    },
+    headline: {
+      km: 'ពង្រឹងធនធានមនុស្ស និងការគ្រប់គ្រងគម្រោងនៅថ្នាក់ក្រោមជាតិ',
+      en: 'Empowering Local Committees & Community Leadership Nationwide',
+    },
+    intro: {
+      km: 'ក្រុមការងារបច្ចេកទេសនៃស្ថាប័ន ម.ស.ក ចុះអនុវត្តផ្ទាល់តាមបណ្ដាខេត្ត ដើម្បីបណ្ដុះបណ្ដាលផែនការថវិកា និងអភិបាលកិច្ចសហគមន៍។',
+      en: 'Mobile M.S.K. facilitation teams deliver applied project governance and participatory planning clinics directly to rural districts.',
+    },
+    primaryCtaHref: '#activities',
+    primaryCtaLabel: { km: 'មើលសកម្មភាព', en: 'View Activities' },
+    secondaryCtaHref: '#gallery',
+    secondaryCtaLabel: { km: 'វិចិត្រសាលរូបភាព', en: 'Media Gallery' },
+  },
+];
 
 export const ANNOUNCEMENTS: AnnouncementItem[] = [
   {
